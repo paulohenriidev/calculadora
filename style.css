@@ -1,0 +1,104 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-weight: 600;
+  font-size: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #837ece;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+svg {
+  width: 60%;
+  filter: invert();
+}
+.container {
+  height: 700px;
+  width: 420px;
+  background-color: #2d2a37;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  grid-template-rows: 250px 350px;
+  padding: 2%;
+  border-radius: 48px;
+}
+
+.containerButtons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  gap: 12px;
+}
+.containerView {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8%;
+}
+
+.text {
+  color: #ffffff34;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 30%;
+}
+.text-result {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 50px;
+  margin-right: 10px;
+  color: #ffff;
+}
+.btn {
+  width: 75px;
+  height: 70px;
+  background-color: #322e3e;
+  color: #ffff;
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+}
+.btnClear {
+  width: 75px;
+  height: 70px;
+  background-color: #322e3e;
+  color: #975dfa;
+  padding: 10%;
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+.btnOpr {
+  width: 75px;
+  height: 70px;
+  background-color: #472a76;
+  color: #ffff;
+  padding: 10%;
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+}
+.btnEqual {
+  width: 75px;
+  height: 70px;
+  background-color: #975dfa;
+  color: #ffff;
+  padding: 10%;
+  border: none;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.6;
+}
